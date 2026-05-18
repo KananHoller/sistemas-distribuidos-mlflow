@@ -1,0 +1,14 @@
+# Ambientes Virtuais
+.venv/
+venv/
+__pycache__/
+
+# Variáveis de Ambiente (Senhas)
+.env
+
+# Ignorar pastas de banco de dados caso tenham sido criadas localmente
+docker/postgres_data/
+docker/minio_data/
+
+# Arquivos do sistema operacional
+.DS_Store
